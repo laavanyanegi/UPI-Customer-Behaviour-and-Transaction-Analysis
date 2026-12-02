@@ -1,5 +1,5 @@
 <h1>UPI Customer Behaviour &amp; Transaction Analysis</h1>
-<p><strong>Project</strong>: SchnellPe &mdash; UPI Customer Behaviour &amp; Transaction Analysis<br /><strong>Role</strong>: Product Analyst (Simulated)<br /><strong>Tools</strong>: MySQL 8, Microsoft Excel, Power BI<br /><strong>Project</strong>: Product Analytics Case Study</p>
+<p><strong>Title</strong>: SchnellPe &mdash; UPI Customer Behaviour &amp; Transaction Analysis<br /><strong>Project</strong>: Product Analytics Case Study<br /><strong>Role</strong>: Product Analyst (Simulated)<br /><strong>Tools</strong>: MySQL 8, Microsoft Excel, Power BI<br /></p>
 <p><em>DATA DISCLAIMER: All customer, transaction, bank and merchant-level records used in this project are synthetic and fictional. The findings represent patterns within a simulated dataset and do not reflect actual UPI market performance.</em></p>
 <h2>1. Business Context</h2>
 <p><strong>SchnellPe </strong>is a fictional consumer fintech application seeking to understand payment reliability and identify friction in its UPI payment journey. The product team wants to understand transaction outcomes, payment failures, bank and device-level performance, and retry behaviour to identify areas requiring further investigation.</p>
